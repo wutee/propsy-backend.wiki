@@ -1,6 +1,6 @@
 # XSRF
 
-W odpowiedzi na każdy request do api dostajemy 2 cookies:
+W odpowiedzi na każdy request (nawet taki na który dostaliśmy odpowiedź o niepoprawnym XSRF-TOKEN) do api dostajemy 2 cookies:
 - X-XSRF-TOKEN
 - JSESSIONID
 
@@ -9,6 +9,8 @@ W odpowiedzi na każdy request do api dostajemy 2 cookies:
 Aby api mogło zweryfikować tożsamość użytkownika należy doklejać obie wartości w nagłówkach.
 
 Bez poprawnego tokena XSRF dostępne są tylko GETy.
+
+
 
 # Autoryzacja
 
