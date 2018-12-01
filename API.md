@@ -26,3 +26,5 @@ Aby sprawdzić czy jesteśmy zalogowani należy wysłać GET pod api/authenticat
 
 ![check](https://i.imgur.com/mzMEZx5.png)
 
+Aby się wylogować należy wysłać POST pod api/logout
+
